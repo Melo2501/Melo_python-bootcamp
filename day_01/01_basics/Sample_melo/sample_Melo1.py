@@ -1,26 +1,9 @@
-result = 9999
-print(result)
+def product (x, y, z):
+    multiply = x * y * z
+    print(multiply)
 
-result = "hello"
-print(result)
+x = int(input("Please provide the first number: "))
+y = int(input("Please provide the second number: "))
+z = int(input("Please provide the third number: "))
 
-menu = """
-Welcome to my Application
-Insert 1 coin
-To play
-"""
-
-app = """
-
-
-
-
-
-
-
-"""
-
-print (menu)
-print(app)
-
-input()
+product(x,y,z)

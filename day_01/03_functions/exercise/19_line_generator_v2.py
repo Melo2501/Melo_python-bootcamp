@@ -1,9 +1,8 @@
-"""
-    TODO: Create a function `line_generator` that has a parameter `number` and prints the following:
-	Line 1
-	Line 2
-	...
-	Line number
-"""
 
-# TODO: Use the function once
+def line_generator(count):
+    for i in range (1,count+1):
+        print("Line", i)
+
+number = int(input("Please provide a number: "))
+line_generator(number)
+
