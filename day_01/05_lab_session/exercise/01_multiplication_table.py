@@ -17,3 +17,5 @@ number = 3
 3 x 9 = 27
 3 x 10 = 30
 """
+for i in range (10):
+     print(str(number) + "X" + )
