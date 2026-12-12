@@ -14,7 +14,7 @@ while running:
         pass
     if command == "sub":
         number = input("Please Provide a number: ")
-        total -= 3
+        total -= int(number)
         print("Total: ", total)
         # TODO: Ask for number
         # TODO: Add that number to the total
