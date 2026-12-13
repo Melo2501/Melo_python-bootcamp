@@ -18,9 +18,8 @@ number = 3
 3 x 10 = 30
 """
 
-for i in range (1, 10+1):
-
+for i in range (1, 11):
      product = number * i
-     print(str(number), " X" ,   i , product)
+     print(number, "X" ,   i , "=", product)
 
 
