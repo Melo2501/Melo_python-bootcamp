@@ -1,5 +1,5 @@
 # TODO: Ask the user for an integer input
-number = int(input("Pick a number: "))
+number = int(input("Pick a number to display the multiplication table of: "))
 
 # TODO: Print the multiplication table for that number
 """
