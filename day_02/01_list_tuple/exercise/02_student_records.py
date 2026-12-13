@@ -8,6 +8,12 @@ Student Records:
     Student: Maria scored 90 in the exam.
     Student: Joseph scored 81 in the exam.
 """
-print(f"Student: name scored score in the exam.")
+for student_name, student_score in zip (student_names, student_scores):
+    print(f"Student: {student_name} scored {student_score} in the exam.")
 
 # Challenge: Print the highest scorer
+for student_score in student_scores:
+    if student_score >= 90:
+        print(f"{student_name} is the highest scorer.")
+    else:
+        print("")

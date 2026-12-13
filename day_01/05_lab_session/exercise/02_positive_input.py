@@ -6,3 +6,7 @@ number_converted = int(number)
 
 # TODO: Reject zero and negative numbers.
 # TODO: Keep asking until the input is valid, then return it.
+#while loop to
+number = number_converted <= 0
+while number == False:
+
