@@ -15,5 +15,12 @@ cards = []
     3 of Diamonds
     ...
 """
+for suit in suits:
+    for rank in ranks:
+        card = f"{rank} of {suit}"
+        cards.append(card)
 
+
+print(len(cards))
 print(cards)
+
