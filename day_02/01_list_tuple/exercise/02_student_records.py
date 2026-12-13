@@ -12,9 +12,6 @@ for student_name, student_score in zip (student_names, student_scores):
     print(f"Student: {student_name} scored {student_score} in the exam.")
 
 # Challenge: Print the highest scorer
-highest_score = None
-for student_score in student_scores:
-    if student_score > highest_score:
-        highest_score = student_score
-        print(f"{student_name} is the highest scorer.")
-
+highest_score = max(student_scores)
+if highest_score == 90:
+    print(f"{student_name} is the highest scorer.")
