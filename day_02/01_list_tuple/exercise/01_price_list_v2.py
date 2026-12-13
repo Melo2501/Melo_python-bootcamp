@@ -14,3 +14,10 @@ print("*"*100)
 print("New Price:", prices[0])
 print("New Price:", prices[2])
 print("New Price:", prices[-1])
+
+# TODO: Remove the -200
+
+new_price = prices.pop(-2)
+
+print(new_price)
+print(prices)

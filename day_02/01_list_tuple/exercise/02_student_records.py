@@ -13,5 +13,6 @@ for student_name, student_score in zip (student_names, student_scores):
 
 # Challenge: Print the highest scorer
 highest_score = max(student_scores)
+highest_score_index = student_scores.index(highest_score)
 if highest_score == 90:
-    print(f"{student_name} is the highest scorer.")
+    print(f"{highest_score_index} is the highest scorer.")
