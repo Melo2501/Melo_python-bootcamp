@@ -19,7 +19,8 @@ number = 3
 """
 
 for i in range (1, 10+1):
+
      product = number * i
-     print(str(number) + " X" + "", i )
+     print(str(number), " X" ,   i , product)
 
 
