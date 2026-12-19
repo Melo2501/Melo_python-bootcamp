@@ -9,21 +9,23 @@ class CashPayment:
 class OnlinePayment:
     def __init__(self, amount, fee):
         # TODO: Store amount and fee
+        self.amount = amount
+        self.fee = fee
         pass
 
     def total(self):
         # TODO: Return amount + fee
-        pass
-
+        return self.amount + self.fee
 
 class DiscountedPayment:
     def __init__(self, amount, discount):
         # TODO: Store amount and discount
-        pass
+        self.amount = amount
+        self.discount = discount
 
     def total(self):
         # TODO: Return amount - discount
-        pass
+        return self.amount - self.discount
 
 
 payments = [

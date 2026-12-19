@@ -8,6 +8,6 @@ class Book:
     def __str__(self):
         return f"{self.title}, {self.author}, {self.book_id}, {self.book_publisher}"
 
-book1 = Book(input("Please enter a title of the book: "), input("Please enter name of the author: "), input("Please enter book ID: "), input("Who is the book publisher?")
+book1 = Book(input("Please enter a title of the book: "), input("Please enter name of the author: "), input("Please enter book ID: "), input("Who is the book publisher?"))
 
 print(book1)

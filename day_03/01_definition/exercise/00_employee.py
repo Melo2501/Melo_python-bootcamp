@@ -1,6 +1,3 @@
-from os import name
-
-
 class Employee:
 
     def __init__(self, name, employee_id):

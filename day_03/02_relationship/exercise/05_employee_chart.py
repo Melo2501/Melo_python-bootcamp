@@ -5,10 +5,18 @@ class Employee:
         self.tasks = []
 
     def work(self, task):
+        task = f"Recruit{name} using {self.recruiting_software}"
+
+    def work(self, task):
         self.tasks.append(task)
 
 
 # TODO: Recruiter inherits from Employee. recruit(name) adds "Recruit <name>" as a task
+class Recruiter(Employee):
+    def __init__(self, name, employee_id):
+        super().__init__(name, employee_id)
+        self.employee_id = employee_id
+
 # TODO: Developer inherits from Employee. code(feature) adds "Code <feature>" as a task
 # TODO: Manager inherits from Employee. manage(team) adds "Manage <team>" as a task
 

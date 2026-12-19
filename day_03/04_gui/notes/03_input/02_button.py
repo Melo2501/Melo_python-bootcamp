@@ -1,11 +1,15 @@
-from guizero import App, PushButton
+from guizero import App, PushButton, TextBox, Text
 
 
-def say_hello():
-    print("Button pressed")
+def greet():
+    greeting.value = f"Hello, {name_box.value}!"
 
 
 app = App(title="Greeter", width=300, height=150)
-PushButton(app, text="Press me", command=say_hello)
+
+Text(app, text="Your name")
+name_box = TextBox(app, width=20)
+PushButton(app, text="Greet", command=greet)
+greeting = Text(app, text="")
 
 app.display()
