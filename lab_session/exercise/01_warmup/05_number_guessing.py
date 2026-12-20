@@ -43,6 +43,8 @@ def print_final_message(tries):
 
 print(get_number_from_user())
 keep_guessing()
+
+print()
 """
 Example:
 Guess a number from 1 to 100: 50
