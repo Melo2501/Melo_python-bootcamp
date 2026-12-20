@@ -1,19 +1,22 @@
 import random
-
-def numbers():
-    """Stores the numbers from 1 to 100 to secret_number list"""
+def generate_numbers():
+    numbers = []
+    """Stores the numbers from 1 to 100 to a number list"""
     for n in range(1,101):
-        secret_number = n
+        numbers.append(n)
+    return numbers
 
- # TODO: Pick a secret number from 1 to 100
+# TODO: Pick a secret number from 1 to 100
 def secret_number():
-    """Holds a secret number that is chosen in random"""
-    secret_number = random.randint
-    return secret_number
+    num = random.randint(1,101)
+    return num
+
+def get_number_from_user():
+    number_from_user = int(input(f"Guess a number from 1 to 100: "))
+    return  number_from_user
 
 # TODO: Keep asking "Guess a number from 1 to 100: " until the guess is right
 def show():
-    """"There's a condition that says while the guess is wrong keep asking to guess the numbers"""
     pass
 
 # TODO: Print "Too low" or "Too high" after a wrong guess
@@ -25,6 +28,7 @@ def ask():
 # TODO: Finish with "Got it in 5 tries!"
 def display():
     pass
+
 
 """
 Example:
