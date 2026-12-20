@@ -1,10 +1,4 @@
 import random
-def generate_numbers():
-    numbers = []
-    """Stores the numbers from 1 to 100 to a number list"""
-    for n in range(1,101):
-        numbers.append(n)
-    return numbers
 
 # TODO: Pick a secret number from 1 to 100
 def secret_number():
@@ -16,20 +10,39 @@ def get_number_from_user():
     return  number_from_user
 
 # TODO: Keep asking "Guess a number from 1 to 100: " until the guess is right
-def show():
-    pass
+def keep_guessing():
+    tries = 1
+    number = secret_number()
+
+    while True:
+        guess = get_number_from_user()
+
+        if guess > number:
+            print_wrong_guess_message(low=False)
+            tries +=1
+        elif guess < number:
+            print_wrong_guess_message(low=True)
+            tries +=1
+        else:
+            print_final_message(tries)
+            return
 
 # TODO: Print "Too low" or "Too high" after a wrong guess
-def wrong_guess():
-    pass
+def print_wrong_guess_message(low):
+        if low:
+         print("Too low")
+        else:
+         print("Too high")
+
 # TODO: Print "Enter a whole number" for anything that isn't one, without counting it
 def ask():
     pass
 # TODO: Finish with "Got it in 5 tries!"
-def display():
-    pass
+def print_final_message(tries):
+        print(f"Got it in {tries} tries!")
 
-
+print(get_number_from_user())
+keep_guessing()
 """
 Example:
 Guess a number from 1 to 100: 50
