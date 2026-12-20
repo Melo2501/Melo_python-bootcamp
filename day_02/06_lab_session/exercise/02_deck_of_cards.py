@@ -28,7 +28,7 @@ def draw_random(deck):
 
 def show(deck):
     """TODO: Print all cards in deck"""
-    print(cards)
+    print(card)
     return
 
 def add_top(deck, other):

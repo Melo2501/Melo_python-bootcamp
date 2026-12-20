@@ -4,16 +4,27 @@
 # Keep the behavior: the last line must still print "Mouse: 23 left"
 
 
-class P:
-    def __init__(s,n,q):
-        s.n=n
-        s.q=q
-    def a(s,x): s.q+=x
-    def r(s,x):
-        if x>s.q: raise ValueError("not enough")
-        s.q-=x
-    def d(s): return s.n+": "+str(s.q)+" left"
-p=P("Mouse",25)
-p.a(3)
-p.r(5)
-print(p.d())
+class Product:
+    def __init__(self,name,quantity):
+        """"""
+        self.number=name
+        self.quantity=quantity
+
+    def add(self,x): self.quantity+=x
+
+    def refactor(self,x):
+
+        if x>self.quantity: raise ValueError("not enough")
+
+        self.quantity-=x
+
+    def display(self):
+        return self.number+": "+str(self.quantity)+" left"
+
+product=Product("Mouse",25)
+
+product.add(3)
+
+product.refactor(5)
+
+print(product.define())

@@ -1,10 +1,28 @@
 import random
 
-# TODO: Pick a secret number from 1 to 100
+def numbers():
+    """Stores the numbers from 1 to 100 to secret_number list"""
+    for n in range(1,101):
+        secret_number = n
+
+ # TODO: Pick a secret number from 1 to 100
+def secret_number():
+    secret_number = random.choice
+    pass
 # TODO: Keep asking "Guess a number from 1 to 100: " until the guess is right
+def show():
+    pass
+
 # TODO: Print "Too low" or "Too high" after a wrong guess
+def wrong_guess():
+    pass
 # TODO: Print "Enter a whole number" for anything that isn't one, without counting it
+def ask():
+    pass
 # TODO: Finish with "Got it in 5 tries!"
+def display():
+    pass
+
 """
 Example:
 Guess a number from 1 to 100: 50

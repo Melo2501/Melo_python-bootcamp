@@ -8,10 +8,13 @@ MESSAGES = {"win": "You win!", "lose": "You lose!", "draw": "It's a draw"}
 COLORS = {"win": "#15803d", "lose": "#b91c1c", "draw": "#475569"}
 
 # TODO: Make a score dict that counts "win", "lose", and "draw", starting at 0
-
+win =[]
+lose=[]
+draw=[]
 
 def decide(player, computer):
     """Return "win", "lose", or "draw" from the player's side"""
+
     pass
 
 
