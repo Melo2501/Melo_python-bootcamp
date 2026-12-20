@@ -7,10 +7,13 @@ def numbers():
 
  # TODO: Pick a secret number from 1 to 100
 def secret_number():
-    secret_number = random.choice
-    pass
+    """Holds a secret number that is chosen in random"""
+    secret_number = random.randint
+    return secret_number
+
 # TODO: Keep asking "Guess a number from 1 to 100: " until the guess is right
 def show():
+    """"There's a condition that says while the guess is wrong keep asking to guess the numbers"""
     pass
 
 # TODO: Print "Too low" or "Too high" after a wrong guess
